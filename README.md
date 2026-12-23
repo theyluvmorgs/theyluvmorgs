@@ -1,16 +1,62 @@
-## Hi there 👋
+# `ali@rks:~$ whoami`
 
-<!--
-**morganuy17/morganuy17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Muhammad Sheik Al Malik**
 
-Here are some ideas to get you started:
+`Cybersecurity Student`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### `ali@rks:~$ cat about.txt`
+
+I'm a Cybersecurity Engineering student from Indonesia, currently exploring the world of offensive security.
+
+I enjoy learning how systems work, experimenting with security tools, and solving challenges through hands-on practice.
+
+- 🔍 Currently exploring **Red Teaming & Penetration Testing**
+    
+- 🎯 Learning through **TryHackMe, Hack The Box**
+    
+- 📚 Documenting my learning journey along the way.
+    
+
+### `ali@rks:~$ ls ~/interests`
+
+- Offensive Security
+    
+- Penetration Testing
+    
+- Vulnerability Assessment
+    
+- Web Application Security
+    
+- CTF Challenges
+    
+### `ali@rks:~$ ls ~/tools`
+
+|Tool|Purpose|
+|---|---|
+|Kali Linux|Pentesting Environment|
+|Nmap|Network Scanning|
+|Gobuster|Directory Enumeration|
+|Metasploit|Exploitation Framework|
+|Burp Suite|Web Security Testing|
+|John the Ripper|Password Auditing|
+|Hydra|Login Testing|
+
+### `ali@rks:~$ cat status.txt`
+
+```
+[+] Exploring Offensive Security
+[+] Practicing CTF Challenges
+[+] Learning Web Security
+[+] Exploring Penetration Testing
+[ ] Still learning...
+```
+
+### `ali@rks:~$ git log --oneline`
+
+Learning by doing. Breaking things in labs. Understanding why.
+
+---
+
+`ali@rks:~$ exit`
